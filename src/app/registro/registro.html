@@ -1,0 +1,49 @@
+<header class="encabezado-negro">
+    <div class="centrar-texto">
+        <h1 class="titulo-gym"><span class="texto-blanco">Gym</span><span class="texto-amarillo">Zink</span></h1>
+    </div>
+</header>
+<br>
+<br>
+
+<div class="tarjeta-gym centrar-tarjeta">
+    <div class="card-header bg-white">
+        <div class="centrar-texto">
+            <span class="texto-subtitulo">Registra tu cuenta</span>
+        </div>
+    </div>
+    <br>
+
+    <label for="name" class="label-gym">Ingresa tu nombre(Nombres):</label>
+    <input id="name" class="input-gym" placeholder="Ej: Nombre">
+    <br>
+
+    <label for="surname" class="label-gym">Ingresa tu apellido(Apellidos):</label>
+    <input id="surname" class="input-gym" placeholder="Ej: Apellido">
+
+    <label for="email" class="label-gym">Ingresa un correo:</label>
+    <input id="email" type="email" class="input-gym" placeholder="Ejemplo@gmail.com">
+    <br>
+
+    <label for="phone" class="label-gym">Ingresa tu número de teléfono:</label>
+    <input id="phone" type="tel" class="input-gym" placeholder="Ej: 565655...">
+    <br>
+
+    <label for="password" class="label-gym">Ingresa tu contraseña:</label>
+    <input id="password" type="password" class="input-gym" placeholder="Ej: contraseña">
+
+    <div class="centrar-texto">
+        <label>
+            <input type="checkbox"> Acepta que quiero recibir ofertas y novedades.
+        </label>
+        <br>
+        <label>
+            <!-- En Angular usamos routerLink en lugar de href o eventos onclick para navegar -->
+            <input type="checkbox"> <a routerLink="/terminos" style="cursor: pointer; color: blue; text-decoration: underline;">Acepta los términos y condiciones.</a>
+        </label>
+    </div>
+    <br>
+
+    <!-- Sustituimos el onclick por routerLink -->
+    <button class="btn-gym btn-negro" routerLink="/login">Crear cuenta</button>
+</div>
